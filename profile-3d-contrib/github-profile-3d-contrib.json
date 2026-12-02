@@ -5,15 +5,15 @@
     "backgroundColor": "#000000",
     "foregroundColor": "#ffffff",
     "strongColor": "#ffffff",
-    "weakColor": "#8b8b8b",
-    "radarColor": "#B3123A",
+    "weakColor": "#8a8a8a",
+    "radarColor": "#6D001A",
     "growingAnimation": true,
     "contribColors": [
-      "#140005",
+      "#1a0007",
       "#4a0012",
       "#6D001A",
-      "#B3123A",
-      "#ff2e5f"
+      "#d9d9d9",
+      "#ffffff"
     ]
   }
 ]
