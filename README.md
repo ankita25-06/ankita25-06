@@ -13,8 +13,9 @@
       <h2>ABOUT ME</h2>
       <p>
         <b>Hey everyone, I'm Ankita.</b><br/><br/>
-        I'm a developer who loves turning ideas into clean, impactful and
-        visually engaging websites, with a focus on AI, ML and Full-Stack Web Development.
+        I’m a Computer Science student and web development intern passionate about building interactive web applications, exploring AI agents, and solving algorithmic challenges. I enjoy merging tech with creativity—turning abstract concepts into functional tools, crisp user interfaces, and visual art.
+
+- ANKITA MALLIK
       </p>
     </td>
     <td width="62%" valign="middle" align="center">
@@ -66,7 +67,7 @@
 ## ◐ GitHub Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.shion.dev/api?username=ankita25-06&show_icons=true&hide_rank=true&count_private=true&bg_color=0d1117&title_color=ffffff&text_color=c9c9c9&icon_color=ffffff&border_color=ffffff" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.shion.dev/api?username=ankita25-06&show_icons=true&hide_rank=true&count_private=true&hide=commits&bg_color=0d1117&title_color=ffffff&text_color=c9c9c9&icon_color=ffffff&border_color=ffffff" alt="GitHub Stats" />
   <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ankita25-06&layout=compact&bg_color=0d1117&title_color=ffffff&text_color=c9c9c9&border_color=ffffff" alt="Top Languages" />
   <br/>
   <img src="https://streak-stats.demolab.com/?user=ankita25-06&background=0d1117&stroke=ffffff&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=c9c9c9&dates=8b8b8b&border=ffffff" alt="GitHub Streak" />
