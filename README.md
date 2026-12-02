@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FFFFFF&center=true&vCenter=true&width=620&lines=Hey+everyone%2C+I'm+Ankita;AI+%26+ML+Enthusiast;Full-Stack+Web+Developer;Building+Interactive+3D+Web+Experiences" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1200&color=FFFFFF&center=true&vCenter=true&width=800&height=60&lines=Hey+everyone%2C+I'm+Ankita;AI+%26+ML+Enthusiast;Full-Stack+Web+Developer;Building+Interactive+3D+Web+Experiences" alt="Typing intro" />
 
 </div>
 
@@ -12,14 +12,12 @@
 <table align="center" width="100%">
   <tr>
     <td width="38%" valign="middle" align="center">
-      <h2>ABOUT ME</h2>
-      <p>
-        <br/><br/>
-        I’m a Computer Science student and web development intern passionate about building interactive web applications, exploring AI agents, and solving algorithmic challenges. I enjoy merging tech with creativity—turning abstract concepts into functional tools, crisp user interfaces, and visual art.
-
-- ANKITA MALLIK
-      </p>
-    </td>
+  <h1>ABOUT ME</h1>
+  <h3>
+    I’m a Computer Science student and web development intern passionate about building interactive web applications, exploring AI agents, and solving algorithmic challenges. I enjoy merging tech with creativity, turning abstract concepts into functional tools, crisp user interfaces, and visual art.
+  </h3>
+  <h3>— ANKITA MALLIK</h3>
+</td>
     <td width="62%" valign="middle" align="center">
       <img src="./profile-3d-contrib/profile-moon.svg" width="100%" alt="3D Profile Graph" />
     </td>
