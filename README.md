@@ -12,7 +12,7 @@
     <td width="38%" valign="middle" align="center">
       <h2>ABOUT ME</h2>
       <p>
-        <b>Hey everyone, I'm Ankita.</b><br/><br/>
+        <br/><br/>
         I’m a Computer Science student and web development intern passionate about building interactive web applications, exploring AI agents, and solving algorithmic challenges. I enjoy merging tech with creativity—turning abstract concepts into functional tools, crisp user interfaces, and visual art.
 
 - ANKITA MALLIK
