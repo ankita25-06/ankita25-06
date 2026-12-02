@@ -1,0 +1,19 @@
+[
+  {
+    "type": "normal",
+    "fileName": "profile-moon.svg",
+    "backgroundColor": "#210635",
+    "foregroundColor": "#F5D5E0",
+    "strongColor": "#F5D5E0",
+    "weakColor": "#6667AB",
+    "radarColor": "#7B337E",
+    "growingAnimation": true,
+    "contribColors": [
+      "#420D4B",
+      "#7B337E",
+      "#6667AB",
+      "#A79BD3",
+      "#F5D5E0"
+    ]
+  }
+]
