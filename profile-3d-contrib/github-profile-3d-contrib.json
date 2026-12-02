@@ -2,18 +2,18 @@
   {
     "type": "normal",
     "fileName": "profile-moon.svg",
-    "backgroundColor": "#210635",
-    "foregroundColor": "#F5D5E0",
-    "strongColor": "#F5D5E0",
-    "weakColor": "#6667AB",
-    "radarColor": "#7B337E",
+    "backgroundColor": "#0d1117",
+    "foregroundColor": "#ffffff",
+    "strongColor": "#ffffff",
+    "weakColor": "#8b8b8b",
+    "radarColor": "#ffffff",
     "growingAnimation": true,
     "contribColors": [
-      "#420D4B",
-      "#7B337E",
-      "#6667AB",
-      "#A79BD3",
-      "#F5D5E0"
+      "#1c1c1c",
+      "#4d4d4d",
+      "#808080",
+      "#bfbfbf",
+      "#ffffff"
     ]
   }
 ]
