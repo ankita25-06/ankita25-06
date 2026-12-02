@@ -1,22 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 160" width="100%" height="160">
-  <rect width="1000" height="160" rx="12" fill="#000000"/>
-  <rect x="0" y="0" width="1000" height="3" fill="#6D001A"/>
+  <defs>
+    <filter id="glow" x="-150%" y="-150%" width="400%" height="400%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <radialGradient id="red" cx="35%" cy="30%" r="75%">
+      <stop offset="0%"   stop-color="#ff6b8f" stop-opacity="0.55"/>
+      <stop offset="55%"  stop-color="#B3123A" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#6D001A" stop-opacity="0.05"/>
+    </radialGradient>
+    <radialGradient id="white" cx="35%" cy="30%" r="75%">
+      <stop offset="0%"   stop-color="#ffffff" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.04"/>
+    </radialGradient>
+  </defs>
 
-  <!-- burgundy bubbles -->
-  <g fill="#6D001A" fill-opacity="0.35" stroke="#B3123A" stroke-opacity="0.8" stroke-width="1.5">
-    <circle cx="60"  cy="170" r="10"><animate attributeName="cy" from="180" to="-20" dur="8s"  begin="-2s" repeatCount="indefinite"/></circle>
-    <circle cx="170" cy="170" r="18"><animate attributeName="cy" from="180" to="-20" dur="11s" begin="-7s" repeatCount="indefinite"/></circle>
-    <circle cx="280" cy="170" r="7"><animate attributeName="cy" from="180" to="-20" dur="6s"  begin="-3s" repeatCount="indefinite"/></circle>
-    <circle cx="390" cy="170" r="14"><animate attributeName="cy" from="180" to="-20" dur="9s"  begin="-5s" repeatCount="indefinite"/></circle>
-    <circle cx="500" cy="170" r="20"><animate attributeName="cy" from="180" to="-20" dur="12s" begin="-9s" repeatCount="indefinite"/></circle>
-    <circle cx="610" cy="170" r="8"><animate attributeName="cy" from="180" to="-20" dur="7s"  begin="-1s" repeatCount="indefinite"/></circle>
-    <circle cx="720" cy="170" r="16"><animate attributeName="cy" from="180" to="-20" dur="10s" begin="-6s" repeatCount="indefinite"/></circle>
+  <!-- burgundy glowing bubbles -->
+  <g fill="url(#red)" stroke="#ff2e5f" stroke-opacity="0.85" stroke-width="1.4" filter="url(#glow)">
+    <circle cx="60"  cy="170" r="10"><animate attributeName="cy" from="180" to="-20" dur="8s"   begin="-2s" repeatCount="indefinite"/></circle>
+    <circle cx="170" cy="170" r="18"><animate attributeName="cy" from="180" to="-20" dur="11s"  begin="-7s" repeatCount="indefinite"/></circle>
+    <circle cx="280" cy="170" r="7"><animate attributeName="cy" from="180" to="-20" dur="6s"   begin="-3s" repeatCount="indefinite"/></circle>
+    <circle cx="390" cy="170" r="14"><animate attributeName="cy" from="180" to="-20" dur="9s"   begin="-5s" repeatCount="indefinite"/></circle>
+    <circle cx="500" cy="170" r="20"><animate attributeName="cy" from="180" to="-20" dur="12s"  begin="-9s" repeatCount="indefinite"/></circle>
+    <circle cx="610" cy="170" r="8"><animate attributeName="cy" from="180" to="-20" dur="7s"   begin="-1s" repeatCount="indefinite"/></circle>
+    <circle cx="720" cy="170" r="16"><animate attributeName="cy" from="180" to="-20" dur="10s"  begin="-6s" repeatCount="indefinite"/></circle>
     <circle cx="830" cy="170" r="9"><animate attributeName="cy" from="180" to="-20" dur="8.5s" begin="-4s" repeatCount="indefinite"/></circle>
     <circle cx="935" cy="170" r="13"><animate attributeName="cy" from="180" to="-20" dur="9.5s" begin="-8s" repeatCount="indefinite"/></circle>
   </g>
 
-  <!-- small white bubbles -->
-  <g fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1">
+  <!-- small white glowing bubbles -->
+  <g fill="url(#white)" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1" filter="url(#glow)">
     <circle cx="115" cy="170" r="5"><animate attributeName="cy" from="180" to="-20" dur="7s"   begin="-5s" repeatCount="indefinite"/></circle>
     <circle cx="335" cy="170" r="4"><animate attributeName="cy" from="180" to="-20" dur="6.5s" begin="-1s" repeatCount="indefinite"/></circle>
     <circle cx="555" cy="170" r="6"><animate attributeName="cy" from="180" to="-20" dur="8s"   begin="-6s" repeatCount="indefinite"/></circle>
