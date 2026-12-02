@@ -92,6 +92,6 @@
 
 <div align="center">
 
-<img src="./walker.svg" width="100%" alt="walking animation" />
+<img src="./walker.svg" width="100%" alt="walking animation"/>
 
 </div>
