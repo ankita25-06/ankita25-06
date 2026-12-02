@@ -6,16 +6,18 @@
 
 <br/>
 
-<!-- ABOUT ME + 3D GRAPH (one section) -->
+<!-- ABOUT ME + 3D GRAPH (side by side) -->
 <table align="center" width="100%">
   <tr>
-    <td align="center">
+    <td width="38%" valign="middle" align="center">
       <h2>ABOUT ME</h2>
       <p>
-        <b>Hey everyone, I'm Ankita.</b><br/>
+        <b>Hey everyone, I'm Ankita.</b><br/><br/>
         I'm a developer who loves turning ideas into clean, impactful and
         visually engaging websites, with a focus on AI, ML and Full-Stack Web Development.
       </p>
+    </td>
+    <td width="62%" valign="middle" align="center">
       <img src="./profile-3d-contrib/profile-moon.svg" width="100%" alt="3D Profile Graph" />
     </td>
   </tr>
