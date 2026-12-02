@@ -92,6 +92,6 @@
 
 <div align = "center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=000011&height=120&section=footer" width="100%" />
+<img src="./bubbles.svg" width="100%" alt="floating bubbles" />
 
 </div>
