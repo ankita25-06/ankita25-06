@@ -89,3 +89,9 @@
 <img src="https://komarev.com/ghpvc/?username=ankita25-06&color=ffffff&style=flat-square&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
+
+<div align = "center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=000011&height=120&section=footer" width="100%" />
+
+</div>
