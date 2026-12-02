@@ -22,26 +22,10 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: profile-3d-contrib/github-profile-3d-contrib.json
 
-      - name: Make graph black and white
-        run: |
-          python3 - << 'PY'
-          import re, pathlib
-          p = pathlib.Path("profile-3d-contrib/profile-moon.svg")
-          s = p.read_text()
-          m = re.search(r"<svg\b[^>]*>", s)
-          tag = m.group(0)
-          if "grayscale" not in tag:
-              if 'style="' in tag:
-                  new = tag.replace('style="', 'style="filter:grayscale(1);', 1)
-              else:
-                  new = tag[:-1] + ' style="filter:grayscale(1)">'
-              p.write_text(s.replace(tag, new, 1))
-          PY
-
       - name: Commit & Push
         run: |
-          git config user.name github-actions
           git config user.email github-actions@github.com
+          git config user.name github-actions
           git add -A .
-          git diff --cached --quiet || git commit -m "generated"
+          git diff --cached --quiet || git commit -m "update the graph"
           git push
