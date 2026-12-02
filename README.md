@@ -13,9 +13,9 @@
   <tr>
     <td width="38%" valign="middle" align="center">
   <h1>ABOUT ME</h1>
-  <h3>
+  <h4>
     I’m a Computer Science student and web development intern passionate about building interactive web applications, exploring AI agents, and solving algorithmic challenges. I enjoy merging tech with creativity, turning abstract concepts into functional tools, crisp user interfaces, and visual art.
-  </h3>
+  </h4>
   <h3>— ANKITA MALLIK</h3>
 </td>
     <td width="62%" valign="middle" align="center">
@@ -77,7 +77,7 @@
 
 ## ◐ Let's Connect
 
-<div align="center">
+<div align="center" >
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-FFFFFF?style=for-the-badge&logo=about.me&logoColor=6D001A)](https://ankita-mallik.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-6D001A?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankita-mallik-22164738a)
@@ -85,9 +85,6 @@
 [![GitHub](https://img.shields.io/badge/GitHub-FFFFFF?style=for-the-badge&logo=github&logoColor=6D001A)](https://github.com/ankita25-06)
 
 <br/>
-
-<img src="https://komarev.com/ghpvc/?username=ankita25-06&color=6D001A&style=flat-square&label=PROFILE+VIEWS" alt="Profile views" />
-
 </div>
 
 <div align="center">
