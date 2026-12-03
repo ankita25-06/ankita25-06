@@ -33,7 +33,7 @@
 
 - 🚀 **Current Focus:** AI, ML & Full-Stack Web Development
 - 💡 **Interests:** Agentic AI & Interactive 3D Web Development
-- 🤝 **Collaborative Work:** [the-blueprint-advisory](https://github.com/pavitrabehera7-ui/the-blueprint-advisory) | [UIG-website](https://github.com/pavitrabehera7-ui/UIG-website) | [Vaat-no-Vepar](https://github.com/ankita25-06/vaat-no-vepar)
+- 🤝 **Collaborative Work:** [the-blueprint-advisory](https://github.com/pavitrabehera7-ui/the-blueprint-advisory) | [UIG-website](https://github.com/pavitrabehera7-ui/UIG-website) | [Vaat-no-Vepar](https://github.com/ankita25-06/vaat-no-vepar) | [Crazy-virality](https://github.com/pavitrabehera7-ui/crazyvirality)
 
 <br/>
 
@@ -63,6 +63,7 @@
   <a href="https://github.com/ankita25-06/Zenith"><img width="48%" src="https://github-readme-stats.shion.dev/api/pin/?username=ankita25-06&repo=Zenith&bg_color=000000&title_color=B3123A&text_color=ffffff&icon_color=B3123A&border_color=6D001A" alt="Zenith" /></a>
   <a href="https://github.com/ankita25-06/PTCG-game"><img width="48%" src="https://github-readme-stats.shion.dev/api/pin/?username=ankita25-06&repo=PTCG-game&bg_color=000000&title_color=B3123A&text_color=ffffff&icon_color=B3123A&border_color=6D001A" alt="PTCG-game" /></a>
   <a href="https://github.com/ankita25-06/titanic_survival-app"><img width="48%" src="https://github-readme-stats.shion.dev/api/pin/?username=ankita25-06&repo=titanic_survival-app&bg_color=000000&title_color=B3123A&text_color=ffffff&icon_color=B3123A&border_color=6D001A" alt="titanic_survival_app" /></a>
+  <a href="https://github.com/ankita25-06/Flight-agent"><img width="48%" src="https://github-readme-stats.shion.dev/api/pin/?username=ankita25-06&repo=Flight-agent&bg_color=000000&title_color=B3123A&text_color=ffffff&icon_color=B3123A&border_color=6D001A" alt="Flight-agent" /></a>
 </div>
 
 <br/>
