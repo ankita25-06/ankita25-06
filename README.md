@@ -70,7 +70,7 @@
   <img height="170" src="https://github-readme-stats.shion.dev/api?username=ankita25-06&show_icons=true&hide_rank=true&count_private=true&hide=commits&bg_color=000000&title_color=B3123A&text_color=ffffff&icon_color=B3123A&border_color=6D001A" alt="GitHub Stats" />
   <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ankita25-06&layout=compact&bg_color=000000&title_color=B3123A&text_color=ffffff&border_color=6D001A" alt="Top Languages" />
   <br/>
-  <img src="https://streak-stats.demolab.com/?user=ankita25-06&background=000000&stroke=6D001A&ring=B3123A&fire=B3123A&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=B3123A&sideLabels=ffffff&dates=8b8b8b&border=6D001A&v=2" alt="GitHub Streak" />
+  <img src="./profile/streak.svg" alt="GitHub Streak" />
 </div>
 
 <br/>
