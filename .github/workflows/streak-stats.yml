@@ -1,0 +1,33 @@
+name: Streak-Stats
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"      # every 6 hours
+  push:
+    paths:
+      - ".github/workflows/streak-stats.yml"
+  workflow_dispatch:           # run manually from the Actions tab
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate streak stats
+        uses: DenverCoder1/github-readme-streak-stats@main
+        with:
+          options: user=${{ github.repository_owner }}&background=000000&stroke=6D001A&ring=B3123A&fire=B3123A&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=B3123A&sideLabels=ffffff&dates=8b8b8b&border=6D001A
+          path: profile/streak.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit streak stats
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/streak.svg
+          git commit -m "Update streak stats" || exit 0
+          git pull --rebase
+          git push
