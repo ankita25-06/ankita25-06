@@ -58,7 +58,7 @@
   <a href="https://github.com/ankita25-06/Felinehub"><img width="48%" src="https://github-readme-stats.shion.dev/api/pin/?username=ankita25-06&repo=Felinehub&bg_color=000000&title_color=B3123A&text_color=ffffff&icon_color=B3123A&border_color=6D001A" alt="Felinehub" /></a>
   <a href="https://github.com/ankita25-06/PTCG-game"><img width="48%" src="https://github-readme-stats.shion.dev/api/pin/?username=ankita25-06&repo=PTCG-game&bg_color=000000&title_color=B3123A&text_color=ffffff&icon_color=B3123A&border_color=6D001A" alt="PTCG-game" /></a>
   <a href="https://github.com/ankita25-06/Flight-agent"><img width="48%" src="https://github-readme-stats.shion.dev/api/pin/?username=ankita25-06&repo=Flight-agent&bg_color=000000&title_color=B3123A&text_color=ffffff&icon_color=B3123A&border_color=6D001A" alt="Flight-agent" /></a>
-  <a href="https://github.com/ankita25-06/Zenith"><img width="48%" src="https://github-readme-stats.shion.dev/api/pin/?username=ankita25-06&repo=Zenitht&bg_color=000000&title_color=B3123A&text_color=ffffff&icon_color=B3123A&border_color=6D001A" alt="Zenith" /></a>
+  <a href="https://github.com/ankita25-06/Zenith"><img width="48%" src="https://github-readme-stats.shion.dev/api/pin/?username=ankita25-06&repo=Zenith&bg_color=000000&title_color=B3123A&text_color=ffffff&icon_color=B3123A&border_color=6D001A" alt="Zenith" /></a>
 </div>
 
 <br/>
