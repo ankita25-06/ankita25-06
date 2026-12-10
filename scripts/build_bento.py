@@ -25,8 +25,9 @@ WORK = [
 ]
 
 # ------------------------------------------------------------------ COLOURS
-MAROON, BRIGHT, WHITE, GREY = "#6D001A", "#B3123A", "#FFFFFF", "#C9C9C9"
-FRAME, TILE, BORDER = "#08080a", "#0e0e10", "#4a0013"
+CREAM, GREEN = "#F0EDE4", "#004741"
+MAROON, BRIGHT, WHITE, GREY = GREEN, "#A9CFC5", CREAM, "#C5D4CE"
+FRAME, TILE, BORDER = "url(#bn-frame)", "url(#bn-tile)", "url(#bn-edge)"
 FONT = "'Segoe UI','Helvetica Neue',Arial,sans-serif"
 
 W, H = 1000, 720
@@ -89,10 +90,18 @@ big_path = lshape(X0, Y0, X1, Y1, CX, CY)
 add(f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
     f'width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" '
     f'aria-label="Ankita Mallik: 3D contribution graph, about me, tech stack, work and focus">')
-add(f'<defs><clipPath id="bn-big"><path d="{big_path}"/></clipPath></defs>')
+add(f'<defs><clipPath id="bn-big"><path d="{big_path}"/></clipPath>'
+    '<linearGradient id="bn-frame" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F0EDE4"/>'
+    '<stop offset="0.5" stop-color="#7d9b94"/><stop offset="1" stop-color="#004741"/></linearGradient>'
+    '<linearGradient id="bn-tile" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a5c53"/>'
+    '<stop offset="1" stop-color="#00302c"/></linearGradient>'
+    '<linearGradient id="bn-edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F0EDE4" stop-opacity="0.85"/>'
+    '<stop offset="1" stop-color="#F0EDE4" stop-opacity="0.15"/></linearGradient>'
+    '<linearGradient id="bn-cream" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F0EDE4"/>'
+    '<stop offset="1" stop-color="#BFD0CA"/></linearGradient></defs>')
 
 # outer frame
-add(f'<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="40" fill="{FRAME}" stroke="#2a2a2e" stroke-width="2"/>')
+add(f'<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="40" fill="{FRAME}" stroke="#F0EDE4" stroke-opacity="0.35" stroke-width="2"/>')
 
 # sidebar
 add(f'<circle cx="50" cy="52" r="30" fill="{TILE}" stroke="{BORDER}" stroke-width="1.5"/>')
@@ -100,13 +109,13 @@ add(f'<g transform="translate(50 52)"><path d="M0,-13 C1.5,-5 5,-1.5 13,0 C5,1.5
     f'C-1.5,5 -5,1.5 -13,0 C-5,-1.5 -1.5,-5 0,-13Z" fill="{WHITE}"/></g>')
 add(f'<rect x="22" y="96" width="56" height="604" rx="28" fill="{TILE}" stroke="{BORDER}" stroke-width="1.5"/>')
 for i, yy in enumerate([132, 176, 220, 264, 308]):
-    add(f'<rect x="44" y="{yy}" width="12" height="12" rx="4" fill="{MAROON if i == 0 else "#3a3a3e"}"/>')
-add(f'<rect x="44" y="600" width="12" height="12" rx="4" fill="#3a3a3e"/>')
-add(f'<circle cx="50" cy="662" r="22" fill="{MAROON}" stroke="{BRIGHT}" stroke-width="1.5"/>')
-add(f'<circle cx="90" cy="336" r="13" fill="{FRAME}" stroke="{BORDER}" stroke-width="1.5"/>')
+    add(f'<rect x="44" y="{yy}" width="12" height="12" rx="4" fill="{CREAM if i == 0 else "#4f7d74"}"/>')
+add(f'<rect x="44" y="600" width="12" height="12" rx="4" fill="#4f7d74"/>')
+add(f'<circle cx="50" cy="662" r="22" fill="url(#bn-cream)" stroke="{BRIGHT}" stroke-width="1.5"/>')
+add(f'<circle cx="90" cy="336" r="13" fill="{GREEN}" stroke="{BORDER}" stroke-width="1.5"/>')
 
 # big tile + 3D graph
-add(f'<path d="{big_path}" fill="#000" stroke="{BORDER}" stroke-width="1.5"/>')
+add(f'<path d="{big_path}" fill="#00302c" stroke="{BORDER}" stroke-width="1.5"/>')
 g = load_graph()
 gx, gy, gw, gh = X0 + 6, Y0 + 6, (X1 - X0) - 12, (CY - Y0) - 12
 if g:
@@ -122,11 +131,11 @@ else:
              14, GREY, anchor="middle"))
 
 # light bar with sparkle (bottom-left of the big tile)
-add(f'<rect x="{X0+22}" y="652" width="214" height="34" rx="17" fill="#e6e6e6"/>')
-add(f'<circle cx="{X0+39}" cy="669" r="12" fill="#111"/>')
+add(f'<rect x="{X0+22}" y="652" width="214" height="34" rx="17" fill="url(#bn-cream)"/>')
+add(f'<circle cx="{X0+39}" cy="669" r="12" fill="{GREEN}"/>')
 add(f'<g transform="translate({X0+39} 669) scale(0.5)"><path d="M0,-13 C1.5,-5 5,-1.5 13,0 C5,1.5 1.5,5 0,13 '
     f'C-1.5,5 -5,1.5 -13,0 C-5,-1.5 -1.5,-5 0,-13Z" fill="#fff"/></g>')
-add(text(X0 + 60, 674, BAR_TEXT, 13, "#111", 600))
+add(text(X0 + 60, 674, BAR_TEXT, 13, GREEN, 600))
 
 # about tile (inside the notch)
 AX, AY = CX + 12, CY + 12
@@ -141,8 +150,8 @@ for line in wrap(ABOUT, AW - 48, 13):
 add(text(AX + 24, min(ty + 8, AY + AH - 16), SIGNATURE, 13, BRIGHT, 700, ls=1))
 
 # right column: role pill
-add(f'<rect x="{RX0}" y="20" width="{RX1-RX0}" height="38" rx="19" fill="{MAROON}" stroke="{BRIGHT}" stroke-width="1"/>')
-add(text((RX0 + RX1) / 2, 44, ROLE_PILL, 12.5, WHITE, 700, "middle", 1.5))
+add(f'<rect x="{RX0}" y="20" width="{RX1-RX0}" height="38" rx="19" fill="url(#bn-cream)"/>')
+add(text((RX0 + RX1) / 2, 44, ROLE_PILL, 12.5, GREEN, 700, "middle", 1.5))
 
 # tech stack tile
 TY0, TY1 = 70, 322
@@ -154,9 +163,11 @@ for i, name in enumerate(STACK):
     pw = len(name) * 7.4 + 24
     if px + pw > maxx:
         px, py = RX0 + 22, py + 40
-    fill, stroke = (MAROON, BRIGHT) if i % 2 == 0 else ("#18181b", MAROON)
-    add(f'<rect x="{px:.1f}" y="{py}" width="{pw:.1f}" height="30" rx="15" fill="{fill}" stroke="{stroke}" stroke-width="1"/>')
-    add(text(round(px + pw / 2, 1), py + 20, name, 12.5, WHITE, 600, "middle"))
+    light = i % 2 == 0
+    fill = "url(#bn-cream)" if light else "#00302c"
+    stroke = "none" if light else CREAM
+    add(f'<rect x="{px:.1f}" y="{py}" width="{pw:.1f}" height="30" rx="15" fill="{fill}" stroke="{stroke}" stroke-opacity="0.5" stroke-width="1"/>')
+    add(text(round(px + pw / 2, 1), py + 20, name, 12.5, GREEN if light else CREAM, 600, "middle"))
     px += pw + 8
 tech_bottom = py + 30
 
