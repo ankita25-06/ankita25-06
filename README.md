@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1200&color=F0EDE4&center=true&vCenter=true&width=800&height=60&lines=Hey+everyone%2C+I'm+Ankita;AI+%26+ML+Enthusiast;Full-Stack+Web+Developer;Building+Interactive+3D+Web+Experiences" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1200&color=F0EDE4&center=true&vCenter=true&width=800&height=60&lines=Hey+everyone%2C+I'm+Ankita;" alt="Typing intro" />
 
 </div>
 
