@@ -81,23 +81,24 @@
 
 <br/>
 
-<!-- ============ BENTO BLOCK 3: Streak / Connect / Cats ============ -->
-<table width="100%">
-  <tr>
-    <td width="62%" align="center" valign="middle">
-      <img src="./profile/streak.svg" width="100%" alt="GitHub Streak" />
-    </td>
-    <td width="38%" align="center" valign="middle">
-      <h3>◐ Let's Connect</h3>
-      <a href="https://ankita-mallik.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-FFFFFF?style=for-the-badge&logo=about.me&logoColor=6D001A" alt="Portfolio" /></a><br/>
-      <a href="https://www.linkedin.com/in/ankita-mallik-22164738a"><img src="https://img.shields.io/badge/LinkedIn-6D001A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a><br/>
-      <a href="https://leetcode.com/u/AnkitaMallik/"><img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a><br/>
-      <a href="https://github.com/ankita25-06"><img src="https://img.shields.io/badge/GitHub-FFFFFF?style=for-the-badge&logo=github&logoColor=6D001A" alt="GitHub" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img src="./walker.svg" width="100%" alt="walking" />
-    </td>
-  </tr>
-</table>
+<!-- ============ BLOCK 3: soft-corner section ============ -->
+<div align="center">
+
+<img src="./profile/streak.svg" width="60%" alt="GitHub Streak" />
+
+<h3>◐ Let's Connect</h3>
+
+<a href="https://ankita-mallik.vercel.app/"><img src="./buttons/portfolio.svg" height="46" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/ankita-mallik-22164738a"><img src="./buttons/linkedin.svg" height="46" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/u/AnkitaMallik/"><img src="./buttons/leetcode.svg" height="46" alt="LeetCode" /></a>
+<a href="https://github.com/ankita25-06"><img src="./buttons/github.svg" height="46" alt="GitHub" /></a>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img src="./walker.svg" width="100%" alt="walking animation"/>
+
+</div>
