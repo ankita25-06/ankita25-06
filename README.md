@@ -20,16 +20,14 @@
 <div align="center">
   <img height="170" src="https://github-readme-stats.shion.dev/api?username=ankita25-06&show_icons=true&hide_rank=true&count_private=true&hide=commits&bg_color=160,004741,00302c&title_color=F0EDE4&text_color=F0EDE4&icon_color=F0EDE4&border_color=7fa59d" alt="GitHub Stats" />
   <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ankita25-06&layout=compact&bg_color=160,004741,00302c&title_color=F0EDE4&text_color=F0EDE4&border_color=7fa59d" alt="Top Languages" />
+  <img src="./profile/streak.svg" width="60%" alt="GitHub Streak" />
 </div>
 
 <br/>
 
 <!-- ============ BLOCK 3: soft-corner section ============ -->
+## ◐ Let's Connect
 <div align="center">
-
-<img src="./profile/streak.svg" width="60%" alt="GitHub Streak" />
-
-<h3>◐ Let's Connect</h3>
 
 <a href="https://ankita-mallik.vercel.app/"><img src="./button/portfolio.svg" height="46" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/ankita-mallik-22164738a"><img src="./button/linkedin.svg" height="46" alt="LinkedIn" /></a>
