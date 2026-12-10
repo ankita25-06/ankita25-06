@@ -11,20 +11,6 @@
 
 <img src="./bento.svg" width="100%" alt="3D contribution graph, about me, tech stack, work and focus" />
 
-<sub>
-🤝 <b>Collaborative:</b>
-<a href="https://github.com/pavitrabehera7-ui/the-blueprint-advisory">the-blueprint-advisory</a> ·
-<a href="https://github.com/pavitrabehera7-ui/UIG-website">UIG-website</a> ·
-<a href="https://github.com/ankita25-06/vaat-no-vepar">Vaat-no-Vepar</a> ·
-<a href="https://github.com/pavitrabehera7-ui/crazyvirality">Crazy-virality</a>
-&nbsp;&nbsp;|&nbsp;&nbsp;
-📌 <b>Featured:</b>
-<a href="https://github.com/ankita25-06/Felinehub">Felinehub</a> ·
-<a href="https://github.com/ankita25-06/PTCG-game">PTCG-game</a> ·
-<a href="https://github.com/ankita25-06/Flight-agent">Flight-agent</a> ·
-<a href="https://github.com/ankita25-06/Zenith">Zenith</a>
-</sub>
-
 </div>
 
 <br/>
@@ -53,9 +39,3 @@
 </div>
 
 <br/>
-
-<div align="center">
-
-<img src="./walker.svg" width="100%" alt="walking animation"/>
-
-</div>
