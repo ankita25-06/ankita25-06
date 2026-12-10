@@ -41,6 +41,12 @@
           <a href="https://github.com/ankita25-06/vaat-no-vepar">Vaat-no-Vepar</a><br/>
           <a href="https://github.com/pavitrabehera7-ui/crazyvirality">Crazy-virality</a>
         </li>
+        <li>📌 <b>Featured Projects:</b><br/>
+          <a href="https://github.com/ankita25-06/Felinehub">Felinehub</a><br/>
+          <a href="https://github.com/ankita25-06/PTCG-game">PTCG-game</a><br/>
+          <a href="https://github.com/ankita25-06/Flight-agent">Flight-agent</a><br/>
+          <a href="https://github.com/ankita25-06/Zenith">Zenith</a>
+        </li>
       </ul>
     </td>
   </tr>
@@ -56,28 +62,12 @@
 
 <br/>
 
-<!-- ============ BENTO BLOCK 2: Projects / Stats ============ -->
-<table width="100%">
-  <tr>
-    <td rowspan="2" width="62%" align="center" valign="middle">
-      <h3>◐ Featured Projects</h3>
-      <a href="https://github.com/ankita25-06/Felinehub"><img width="48%" src="https://github-readme-stats.shion.dev/api/pin/?username=ankita25-06&repo=Felinehub&bg_color=000000&title_color=B3123A&text_color=ffffff&icon_color=B3123A&border_color=6D001A" alt="Felinehub" /></a>
-      <a href="https://github.com/ankita25-06/PTCG-game"><img width="48%" src="https://github-readme-stats.shion.dev/api/pin/?username=ankita25-06&repo=PTCG-game&bg_color=000000&title_color=B3123A&text_color=ffffff&icon_color=B3123A&border_color=6D001A" alt="PTCG-game" /></a>
-      <a href="https://github.com/ankita25-06/Flight-agent"><img width="48%" src="https://github-readme-stats.shion.dev/api/pin/?username=ankita25-06&repo=Flight-agent&bg_color=000000&title_color=B3123A&text_color=ffffff&icon_color=B3123A&border_color=6D001A" alt="Flight-agent" /></a>
-      <a href="https://github.com/ankita25-06/Zenith"><img width="48%" src="https://github-readme-stats.shion.dev/api/pin/?username=ankita25-06&repo=Zenith&bg_color=000000&title_color=B3123A&text_color=ffffff&icon_color=B3123A&border_color=6D001A" alt="Zenith" /></a>
-    </td>
-    <td width="38%" align="center" valign="middle">
-      <h3>◐ GitHub Stats</h3>
-      <img width="100%" src="https://github-readme-stats.shion.dev/api?username=ankita25-06&show_icons=true&hide_rank=true&count_private=true&hide=commits&bg_color=000000&title_color=B3123A&text_color=ffffff&icon_color=B3123A&border_color=6D001A" alt="GitHub Stats" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="middle">
-      <h3>◐ Top Languages</h3>
-      <img width="100%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ankita25-06&layout=compact&bg_color=000000&title_color=B3123A&text_color=ffffff&border_color=6D001A" alt="Top Languages" />
-    </td>
-  </tr>
-</table>
+## ◐ GitHub Stats
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.shion.dev/api?username=ankita25-06&show_icons=true&hide_rank=true&count_private=true&hide=commits&bg_color=000000&title_color=B3123A&text_color=ffffff&icon_color=B3123A&border_color=6D001A" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ankita25-06&layout=compact&bg_color=000000&title_color=B3123A&text_color=ffffff&border_color=6D001A" alt="Top Languages" />
+</div>
 
 <br/>
 
