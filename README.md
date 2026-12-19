@@ -18,8 +18,8 @@
 ## ◐ GitHub Stats
 
 <div align="center">
-  <img src="./profile-summary-card-output/github_dark/3-stats.svg" height="170" alt="GitHub Stats" />
-  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" height="170" alt="Top Languages" />
+  <img src="./profile/stats.svg" height="170" alt="GitHub Stats" />
+<img src="./profile/langs.svg" height="170" alt="Top Languages" />
   <img src="./profile/streak.svg" width="60%" alt="GitHub Streak" />
 </div>
 
