@@ -18,8 +18,8 @@
 ## ◐ GitHub Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.shion.dev/api?username=ankita25-06&show_icons=true&hide_rank=true&count_private=true&hide=commits&bg_color=160,004741,00302c&title_color=F0EDE4&text_color=F0EDE4&icon_color=F0EDE4&border_color=7fa59d" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ankita25-06&layout=compact&bg_color=160,004741,00302c&title_color=F0EDE4&text_color=F0EDE4&border_color=7fa59d" alt="Top Languages" />
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" height="170" alt="GitHub Stats" />
+  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" height="170" alt="Top Languages" />
   <img src="./profile/streak.svg" width="60%" alt="GitHub Streak" />
 </div>
 
