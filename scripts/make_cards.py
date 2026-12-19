@@ -33,6 +33,7 @@ stars = sum(r["stargazerCount"] for r in u["repositories"]["nodes"])
 prs = u["pullRequests"]["totalCount"]
 issues = u["issues"]["totalCount"]
 contrib = u["repositoriesContributedTo"]["totalCount"]
+repos = len(u["repositories"]["nodes"])
 
 langs = {}
 for r in u["repositories"]["nodes"]:
@@ -48,16 +49,16 @@ FONT = 'font-family="Segoe UI, Ubuntu, Arial, sans-serif"'
 
 
 def stats_svg():
-    rows = [("Total Stars", stars), ("Total Commits", commits), ("Total PRs", prs),
+    rows = [("Total Stars", stars), ("Total PRs", prs),
             ("Total Issues", issues), ("Contributed to", contrib)]
     body = f'<text x="24" y="36" {FONT} font-size="20" font-weight="700" fill="{CREAM}">Stats</text>'
     for i, (k, v) in enumerate(rows):
-        y = 66 + i * 24
+        y = 72 + i * 30
         body += (f'<text x="24" y="{y}" {FONT} font-size="14" fill="{CREAM}" fill-opacity="0.8">{k}</text>'
                  f'<text x="200" y="{y}" {FONT} font-size="15" font-weight="700" fill="{CREAM}" text-anchor="end">{v}</text>')
     body += (f'<circle cx="305" cy="92" r="42" fill="none" stroke="{BORDER}" stroke-width="2" stroke-opacity="0.5"/>'
-             f'<text x="305" y="102" {FONT} font-size="30" font-weight="700" fill="{CREAM}" text-anchor="middle">{commits}</text>'
-             f'<text x="305" y="152" {FONT} font-size="11" fill="{CREAM}" fill-opacity="0.7" text-anchor="middle">commits</text>')
+             f'<text x="305" y="102" {FONT} font-size="30" font-weight="700" fill="{CREAM}" text-anchor="middle">{repos}</text>'
+             f'<text x="305" y="152" {FONT} font-size="11" fill="{CREAM}" fill-opacity="0.7" text-anchor="middle">public repos</text>')
     return f'<svg xmlns="http://www.w3.org/2000/svg" width="400" height="170" viewBox="0 0 400 170">{DEFS}{body}</svg>'
 
 
@@ -83,4 +84,4 @@ def langs_svg():
 os.makedirs("profile", exist_ok=True)
 open("profile/stats.svg", "w").write(stats_svg())
 open("profile/langs.svg", "w").write(langs_svg())
-print("done:", stars, commits, prs, issues, contrib, top)
+print("done:", stars, prs, issues, contrib, top)
