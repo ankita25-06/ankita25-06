@@ -41,6 +41,24 @@ jobs:
       - name: Build bento banner
         run: python3 scripts/build_bento.py
 
+      - name: Recolor language donut
+        run: |
+          python3 - << 'PY'
+          import re, pathlib
+          p = pathlib.Path("profile-3d-contrib/profile-moon.svg")
+          s = p.read_text()
+          # GitHub's language colours -> your theme (same palette as the stats card)
+          swap = {
+              "#f34b7d": "#F0EDE4",  # C++
+              "#3572A5": "#7fa59d",  # Python
+              "#f1e05a": "#3f8f84",  # JavaScript
+              "#555555": "#b7d3cc",  # C
+          }
+          for old, new in swap.items():
+              s = re.sub(re.escape(old), new, s, flags=re.I)
+          p.write_text(s)
+          PY
+
       - name: Commit & Push
         run: |
           git config user.name github-actions
