@@ -33,11 +33,6 @@ stars = sum(r["stargazerCount"] for r in u["repositories"]["nodes"])
 prs = u["pullRequests"]["totalCount"]
 issues = u["issues"]["totalCount"]
 contrib = u["repositoriesContributedTo"]["totalCount"]
-commits = u["contributionsCollection"]["totalCommitContributions"]  # last year (fallback)
-try:
-    commits = api(f"https://api.github.com/search/commits?q=author:{USER}&per_page=1")["total_count"]
-except Exception:
-    pass
 
 langs = {}
 for r in u["repositories"]["nodes"]:
