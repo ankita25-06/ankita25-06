@@ -27,4 +27,5 @@ jobs:
           git config user.name github-actions
           git add -A .
           git diff --cached --quiet || git commit -m "update stats cards"
+          git pull --rebase origin main
           git push
