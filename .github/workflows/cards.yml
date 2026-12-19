@@ -1,0 +1,30 @@
+name: Stats Cards
+
+on:
+  schedule:
+    - cron: "0 18 * * *"
+  push:
+    branches: [main]
+    paths: ["scripts/make_cards.py"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+        run: python3 scripts/make_cards.py
+      - name: Commit & Push
+        run: |
+          git config user.email github-actions@github.com
+          git config user.name github-actions
+          git add -A .
+          git diff --cached --quiet || git commit -m "update stats cards"
+          git push
